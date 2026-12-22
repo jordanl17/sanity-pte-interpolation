@@ -63,7 +63,7 @@ apps/
 pnpm build:packages
 ```
 
-This produces `dist/` in each package with ESM (`.js`), CommonJS (`.cjs`), and TypeScript declarations (`.d.ts`).
+This produces `dist/` in each package with ESM (`.js`) and TypeScript declarations (`.d.ts`). `pte-interpolation-core` and `pte-interpolation-react` also ship CommonJS (`.cjs`); `sanity-plugin-pte-interpolation` is ESM-only.
 
 ### Run tests
 

@@ -1,5 +1,6 @@
 import {TagIcon} from '@sanity/icons'
 import {defineArrayMember, defineField} from 'sanity'
+import type {ModalOptions} from 'sanity'
 import {
   createVariableInlineBlock,
   createVariableKeyInput,
@@ -22,7 +23,8 @@ export function interpolationVariables(
     title: 'Variable',
     icon: TagIcon,
     options: {
-      modal: {width: 0},
+      // Sanity's types only list widths 1–5, but the Studio still renders 0 as its narrowest (320px) popover.
+      modal: {width: 0 as ModalOptions['width']},
     },
     fields: [
       defineField({
