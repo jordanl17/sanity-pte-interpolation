@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/jordanl17/sanity-pte-interpolation/compare/sanity-plugin-pte-interpolation-v1.5.0...sanity-plugin-pte-interpolation-v2.0.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* sanity-plugin-pte-interpolation needs Sanity Studio 6.27+ or 7 and React 19.2.2+. The package is ESM-only and needs Node.js >=22.12. @sanity/ui and @sanity/icons are now dependencies instead of peer dependencies.
+
+### Features
+
+* support Sanity Studio v6 and v7 ([#39](https://github.com/jordanl17/sanity-pte-interpolation/issues/39)) ([7ca9def](https://github.com/jordanl17/sanity-pte-interpolation/commit/7ca9def05c0b48631052d12afb23e882755bc89f))
+
 ## [1.5.0](https://github.com/jordanl17/sanity-pte-interpolation/compare/sanity-plugin-pte-interpolation-v1.4.0...sanity-plugin-pte-interpolation-v1.5.0) (2026-06-12)
 
 

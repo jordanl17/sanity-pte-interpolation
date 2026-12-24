@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.0](https://github.com/jordanl17/sanity-pte-interpolation/compare/pte-interpolation-react-v1.5.0...pte-interpolation-react-v2.0.0) (2026-12-24)
+
+
+### Miscellaneous
+
+* **pte-interpolation-react:** Synchronize pte-interpolation versions
+
 ## [1.5.0](https://github.com/jordanl17/sanity-pte-interpolation/compare/pte-interpolation-react-v1.4.0...pte-interpolation-react-v1.5.0) (2026-06-12)
 
 
